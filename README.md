@@ -41,7 +41,7 @@ Recent graduate with experience in database administration, web development and 
 
 ---
 
-## 🎯 Goals for 2025
+## 🎯 Goals for 2027
 
 - [ ] Build and deploy a fullstack app with my own CI/CD pipeline
 - [ ] Get my first DevOps certification 
